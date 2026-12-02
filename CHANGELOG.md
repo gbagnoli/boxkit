@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/gbagnoli/boxkit/compare/v1.0.0...v1.0.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **ubuntu:** include zlib and OpenSSL build dependencies ([0c08772](https://github.com/gbagnoli/boxkit/commit/0c087725d84be280210e62d1e17cacd9b9e09ddc))
+
 ## 1.0.0 (2026-11-10)
 
 
